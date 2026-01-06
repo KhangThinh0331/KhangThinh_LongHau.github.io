@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="../public/css/style.css">
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/css/bootstrap.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/elegant-icons/1.0.0/style.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick.css">
+    <style>
+        @media(max-width: 800px) {
+            .text img {
+                width: 100% !important;
+                height: auto !important;
+            }
+
+            .product__desc img {
+                width: 100% !important;
+                height: auto !important;
+            }
+
+            .product__desc table tr {
+                border-bottom: 1px solid !important;
+            }
+        }
+
+        .footer__top {
+            padding: 40px 20px;
+        }
+
+        button.safe-link {
+            background: none;
+            border: none;
+            padding: 0;
+            text-decoration: none;
+            cursor: pointer;
+            font: inherit;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div id="header"></div>
+    <main class="main">
+        <section class="slider">
+            <div id="carouselExample" class="carousel slide carousel-fade" data-ride="carousel">
+                <ol class="carousel-indicators">
+                    <li data-target="#carouselExample" data-slide-to="0" class="active"></li>
+                    <li data-target="#carouselExample" data-slide-to="1"></li>
+                    <li data-target="#carouselExample" data-slide-to="2"></li>
+                </ol>
+                <div class="carousel-inner">
+                    <div class="item active">
+                        <img src="https://longhau.com.vn/upload/images/lhc-homeslider1b-10042024.jpg" alt="">
+                    </div>
+                    <div class="item">
+                        <img src="https://longhau.com.vn/upload/images/lhc-homeslider-10042024-2.jpg" alt="">
+                    </div>
+                    <div class="item">
+                        <img src="https://longhau.com.vn/upload/images/lhc-homeslider-10042024-3.jpg" alt="">
+                    </div>
+                </div>
+
+                <a class="left carousel-control" href="#carouselExample" data-slide="prev">
+                    <span class="glyphicon glyphicon-chevron-left"></span>
+                </a>
+
+                <a class="right carousel-control" href="#carouselExample" data-slide="next">
+                    <span class="glyphicon glyphicon-chevron-right"></span>
+                </a>
+            </div>
+        </section>
+        <section class="homeAbout">
+            <div class="container">
+                <div class="row">
+                    <div class="col-md-6">
+                        <h2>Giới thiệu về Long Hậu</h2>
+                        <p>
+                            Khu Công Nghiệp Long Hậu là đơn vị tiên phong trong phát triển hạ tầng
+                            khu công nghiệp, nhà xưởng và dịch vụ hỗ trợ đầu tư tại Việt Nam.
+                        </p>
+                        <a href="#" class="btn btn-primary">Xem thêm</a>
+                    </div>
+                    <div class="col-md-6">
+                        <img src="https://upload.wikimedia.org/wikipedia/commons/5/59/Nh%C3%A0_x%C6%B0%E1%BB%9Fng_cao_t%E1%BA%A7ng.jpg"
+                            class="img-responsive">
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="homeProducts">
+            <div class="headings text-center">
+                <p style=" font-size: 2.25em; ">
+                    <span>
+                        <a href="#">Sản phẩm</a>
+                    </span>
+                </p>
+            </div>
+            <div class="homeProducts_slide">
+                <div class="slider-center">
+                    <div>
+                        <img src="https://longhau.com.vn/upload/images/products/Warehouse/1.png">
+                        <div class="homeProduct__info__inner">
+                            <p class="homeProduct__title">
+                                Kho dịch vụ
+                            </p>
+                        </div>
+                    </div>
+                    <div>
+                        <img src="https://longhau.com.vn/upload/images/nuocuongdongchai-kv2024.jpg">
+                        <div class="homeProduct__info__inner">
+                            <p class="homeProduct__title">
+                                Nước uống tinh khiết Dragon
+                            </p>
+                        </div>
+                    </div>
+                    <div><img
+                            src="https://longhau.com.vn/upload/images/products/6%20floor%20factory/high-rise-factory-2.jpg">
+                        <div class="homeProduct__info__inner">
+                            <p class="homeProduct__title">
+                                Nhà xưởng cao tầng
+                            </p>
+                        </div>
+                    </div>
+                    <div>
+                        <img src="https://longhau.com.vn/upload/images/Sanpham/TTTM/mattienttm2025.jpg">
+                        <div class="homeProduct__info__inner">
+                            <p class="homeProduct__title">
+                                Cho thuê mặt bằng trung tâm thương mại | KCN Long Hậu
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="homeAdvantages">
+            <div class="container">
+                <div class="headings text-center">
+                    <p style="font-size: 2.25em;">
+                        <span>Lợi thế nổi bật</span>
+                    </p>
+                </div>
+                <div class="row text-center">
+                    <div class="col-sm-3">
+                        <i class="fa fa-map-marker-alt"></i>
+                        <h4>Vị trí chiến lược</h4>
+                    </div>
+                    <div class="col-sm-3">
+                        <i class="fa fa-industry"></i>
+                        <h4>Hạ tầng hiện đại</h4>
+                    </div>
+                    <div class="col-sm-3">
+                        <i class="fa fa-handshake"></i>
+                        <h4>Dịch vụ trọn gói</h4>
+                    </div>
+                    <div class="col-sm-3">
+                        <i class="fa fa-leaf"></i>
+                        <h4>Phát triển bền vững</h4>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="homeNews">
+            <div class="container">
+                <div class="headings text-center">
+                    <p style="font-size: 2.25em;">
+                        <span>Tin tức & Sự kiện</span>
+                    </p>
+                </div>
+
+                <div class="row">
+                    <div class="col-md-4">
+                        <img src="https://longhau.com.vn/upload/images/le-khoi-cong-igarashi-vietnam.jpg" class="img-responsive">
+                        <h4 class="limit-chars">IGARASHI VIỆT NAM khởi công tổ hợp kho lạnh & kho khô công nghệ cao tại
+                            Khu công nghiệp Long
+                            Hậu</h4>
+                    </div>
+                    <div class="col-md-4">
+                        <img src="https://longhau.com.vn/upload/images/lhc-9791.jpg" class="img-responsive">
+                        <h4 class="limit-chars">Supplier Day 2025 tại KCN Long Hậu: tăng cường kết nối chuỗi cung ứng &
+                            ra mắt không gian
+                            sản xuất bền vững – nhà xưởng đa năng thế hệ mới</h4>
+                    </div>
+                    <div class="col-md-4">
+                        <img src="https://longhau.com.vn/upload/images/HOI%20THAO%20KCN%202025/hoi-thao-long-hau-312.jpg" class="img-responsive">
+                        <h4 class="limit-chars">Hội thao Khu công nghiệp Long Hậu 2025 – nơi gắn kết sức mạnh tập thể
+                        </h4>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+    <div id="footer"></div>
+    <script>
+        async function loadHTML(id, url) {
+            const response = await fetch(url);
+            const html = await response.text();
+            document.getElementById(id).innerHTML = html;
+        }
+
+        loadHTML('header', 'header.html');
+        loadHTML('footer', 'footer.html');
+    </script>
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+    <script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/js/bootstrap.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick.min.js"></script>
+    <script>
+        $(document).ready(function () {
+            $('.slider-center').slick({
+                centerMode: true,
+                slidesToShow: 3,
+                arrows: true,
+                centerPadding: '60px'
+            });
+
+        });
+        document.addEventListener('DOMContentLoaded', function () {
+            let headings = document.querySelectorAll('.limit-chars');
+            let maxLength = 70;
+            headings.forEach(heading => {
+                let originalText = heading.innerText;
+
+                if (originalText.length > maxLength) {
+                    heading.innerText = originalText.substring(0, maxLength) + '...';
+                }
+            });
+        });
+    </script>
+
+</body>
+
+</html>
